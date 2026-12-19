@@ -8,9 +8,9 @@
 
 **A daily auto-updated directory of verified AI, Machine Learning, LLM, MLOps, and Data Science roles from companies hiring worldwide.**
 
-[![Last Updated](https://img.shields.io/badge/Updated-2026--12--18%2007%3A50%20UTC-0066FF?style=flat-square)](https://karier.co/jobs)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--19%2007%3A36%20UTC-0066FF?style=flat-square)](https://karier.co/jobs)
 [![Active Roles](https://img.shields.io/badge/Active%20Roles-100-10B981?style=flat-square)](https://karier.co/jobs)
-[![Countries](https://img.shields.io/badge/Countries-29%2B-6366F1?style=flat-square)](https://karier.co/jobs)
+[![Countries](https://img.shields.io/badge/Countries-30%2B-6366F1?style=flat-square)](https://karier.co/jobs)
 [![Powered by Karier.co](https://img.shields.io/badge/Powered%20by-Karier.co-111827?style=flat-square)](https://karier.co)
 
 <p>
@@ -27,7 +27,7 @@
 This repository curates **fresh, verified AI & Machine Learning roles** worldwide — updated automatically every day by **[Karier.co](https://karier.co)**.
 
 - **What's Included:** Machine Learning Engineers, AI Engineers, LLM & Generative AI Specialists, Research Scientists, Data Scientists, MLOps, and Computer Vision / NLP roles.
-- **Global Coverage:** Active roles across **29+ countries** (remote, hybrid, and on-site).
+- **Global Coverage:** Active roles across **30+ countries** (remote, hybrid, and on-site).
 - **Always Fresh:** Automatically refreshed daily at **07:00 UTC** via GitHub Actions so stale postings drop off.
 - **Salary Transparency:** Displays verified salary ranges whenever disclosed by the employer.
 
@@ -57,11 +57,19 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
   </thead>
   <tbody>
     <tr>
+      <td><strong>Riksarkivet</strong></td>
+      <td><a href="https://karier.co/se/job/data-scientist-to-work-in-our-research-infrastructure-nad-riksarkivet-25614">Data Scientist to work in our research infrastructure NAD+</a></td>
+      <td align="center">🇸🇪&nbsp;SE&nbsp;·&nbsp;Hybrid</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">Today</td>
+      <td align="center"><a href="https://karier.co/se/job/data-scientist-to-work-in-our-research-infrastructure-nad-riksarkivet-25614"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
       <td><strong>Jobgether</strong></td>
       <td><a href="https://karier.co/gb/job/associate-director-data-scientist-signal-processing-jobgether-31939">Associate Director Data Scientist - Signal Processing</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/gb/job/associate-director-data-scientist-signal-processing-jobgether-31939"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -69,7 +77,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/machine-learning-software-engineer-oho-group-25184">Machine Learning Software Engineer</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/gb/job/machine-learning-software-engineer-oho-group-25184"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -77,7 +85,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/artificial-intelligence-engineer-shopquick-37947">Artificial Intelligence Engineer</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/gb/job/artificial-intelligence-engineer-shopquick-37947"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -85,7 +93,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/geospatial-data-scientist-catalytic-ai-90315">Geospatial Data Scientist</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/gb/job/geospatial-data-scientist-catalytic-ai-90315"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -93,7 +101,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/senior-ai-engineer-vla-models-robot-learning-arcus-search-68193">Senior AI Engineer – VLA Models &amp; Robot Learning</a></td>
       <td align="center">🇬🇧&nbsp;GB</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/gb/job/senior-ai-engineer-vla-models-robot-learning-arcus-search-68193"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -101,15 +109,23 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/head-of-machine-learning-data-science-computer-vision-203824-harnham-52840">Head of Machine Learning &amp; Data Science (Computer Vision) 203824</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">Today</td>
+      <td align="center">1d</td>
       <td align="center"><a href="https://karier.co/gb/job/head-of-machine-learning-data-science-computer-vision-203824-harnham-52840"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Harnham - Data &amp; Analytics Recruitment</strong></td>
+      <td><a href="https://karier.co/gb/job/data-scientist-harnham-data-amp-analytics-49810">Data Scientist</a></td>
+      <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Hybrid</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">1d</td>
+      <td align="center"><a href="https://karier.co/gb/job/data-scientist-harnham-data-amp-analytics-49810"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
       <td><strong>Doctrine</strong></td>
       <td><a href="https://karier.co/fr/job/experienced-machine-learning-engineer-netherlands-dutch-doctrine-17040">Experienced Machine Learning Engineer - Netherlands 🇳🇱 (Dutch speaking)</a></td>
       <td align="center">🇫🇷&nbsp;FR&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/fr/job/experienced-machine-learning-engineer-netherlands-dutch-doctrine-17040"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -117,7 +133,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/dk/job/studentermedhjaelper-hk-danmark-96438">Studentermedhjælper</a></td>
       <td align="center">🇩🇰&nbsp;DK</td>
       <td align="right"><code>—</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/dk/job/studentermedhjaelper-hk-danmark-96438"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -125,7 +141,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-grafana-labs-53632">Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>£107.1k–133.8k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/gb/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-grafana-labs-53632"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -133,7 +149,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/es/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-27952">Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote</a></td>
       <td align="center">🇪🇸&nbsp;ES&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>€96.8k–121.1k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/es/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-27952"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -141,7 +157,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ie/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-81490">Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote</a></td>
       <td align="center">🇮🇪&nbsp;IE&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>€121.1k–151.4k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/ie/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-81490"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -149,7 +165,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-49760">Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote</a></td>
       <td align="center">🇩🇪&nbsp;DE&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>€113k–141.3k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/de/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-49760"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -157,7 +173,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/se/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-46665">Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote</a></td>
       <td align="center">🇸🇪&nbsp;SE&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>SEK 922.5k–1.2M/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/se/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-46665"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -165,7 +181,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ca/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-67972">Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote</a></td>
       <td align="center">🇨🇦&nbsp;CA&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>CA$192.9k–231.5k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/ca/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-grafana-labs-67972"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -173,7 +189,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa-grafana-labs-55360">Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$189.4k–236.7k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa-grafana-labs-55360"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -181,7 +197,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ca/job/senior-engineering-manager-grafana-ai-canada-remote-grafana-labs-77249">Senior Engineering Manager, Grafana AI | Canada | Remote</a></td>
       <td align="center">🇨🇦&nbsp;CA&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>CA$218.9k–262.6k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/ca/job/senior-engineering-manager-grafana-ai-canada-remote-grafana-labs-77249"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -189,7 +205,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/senior-engineering-manager-grafana-ai-usa-remote-grafana-labs-99238">Senior Engineering Manager, Grafana AI | USA | Remote</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$214.9k–257.8k/yr</code></td>
-      <td align="center">1d</td>
+      <td align="center">2d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-engineering-manager-grafana-ai-usa-remote-grafana-labs-99238"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -197,7 +213,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/senior-ai-engineer-llm-inference-fine-tuning-jobgether-53244">Senior AI Engineer (LLM Inference &amp; Fine-Tuning)</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/in/job/senior-ai-engineer-llm-inference-fine-tuning-jobgether-53244"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -205,15 +221,23 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ca/job/senior-ii-data-scientist-jobgether-16741">Senior II Data Scientist</a></td>
       <td align="center">🇨🇦&nbsp;CA&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>CA$120.4k–216.6k/yr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/ca/job/senior-ii-data-scientist-jobgether-16741"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>prosolco-2</strong></td>
+      <td><a href="https://karier.co/us/job/forward-deployed-engineer-trainer-fdet-palantir-maven-ai-prosolco-2-33126">Forward Deployed Engineer &amp; Trainer (FDET), Palantir Maven/AI &amp; Data Engineering (9967-1)</a></td>
+      <td align="center">🇺🇸&nbsp;US</td>
+      <td align="right"><code>$90–100/hr</code></td>
+      <td align="center">3d</td>
+      <td align="center"><a href="https://karier.co/us/job/forward-deployed-engineer-trainer-fdet-palantir-maven-ai-prosolco-2-33126"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
       <td><strong>Bakertilly Strego</strong></td>
       <td><a href="https://karier.co/fr/job/data-scientist-h-f-bakertilly-strego-50923">Data scientist H/F</a></td>
       <td align="center">🇫🇷&nbsp;FR&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/fr/job/data-scientist-h-f-bakertilly-strego-50923"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -221,7 +245,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/qc-scientist-asahi-kasei-83474">QC Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$40–45/hr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/qc-scientist-asahi-kasei-83474"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -229,7 +253,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ar/job/consultor-funcional-sap-business-one-localizacion-argentina-siglo-bpo-68143">Consultor Funcional SAP Business One – Localización Argentina</a></td>
       <td align="center">🇦🇷&nbsp;AR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/ar/job/consultor-funcional-sap-business-one-localizacion-argentina-siglo-bpo-68143"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -237,7 +261,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/senior-research-scientis-evaluation-benchmarks-doctronic-30795">Senior Research Scientis, Evaluation &amp; Benchmarks</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$200k–300k/yr</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-research-scientis-evaluation-benchmarks-doctronic-30795"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -245,7 +269,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/data-scientist-artificial-intelligence-ibm-71684">Data Scientist-Artificial Intelligence</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">2d</td>
+      <td align="center">3d</td>
       <td align="center"><a href="https://karier.co/in/job/data-scientist-artificial-intelligence-ibm-71684"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -253,7 +277,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/data-scientist-anlage-infotech-39075">Data Scientist</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>₹1.5M–2.0M/yr</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/in/job/data-scientist-anlage-infotech-39075"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -261,7 +285,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/machine-learning-engineer-multiple-positions-tik-tok-84234">Machine Learning Engineer (Multiple Positions)</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$171.4k–316.8k/yr</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/us/job/machine-learning-engineer-multiple-positions-tik-tok-84234"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -269,7 +293,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/nl/job/data-scientist-retail-consumer-products-cgi-83839">Data Scientist – Retail &amp; Consumer Products</a></td>
       <td align="center">🇳🇱&nbsp;NL&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/nl/job/data-scientist-retail-consumer-products-cgi-83839"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -277,7 +301,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/br/job/designer-grafico-inteligencia-artificial-rhf-sao-bento-do-sul-sc-59278">Designer Gráfico – Inteligência Artificial</a></td>
       <td align="center">🇧🇷&nbsp;BR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/br/job/designer-grafico-inteligencia-artificial-rhf-sao-bento-do-sul-sc-59278"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -285,7 +309,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/research-engineer-harrison-clarke-24877">Research Engineer</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/us/job/research-engineer-harrison-clarke-24877"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -293,7 +317,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/artificial-intelligence-engineer-talent-corner-hr-services-47115">Artificial Intelligence Engineer</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">3d</td>
+      <td align="center">4d</td>
       <td align="center"><a href="https://karier.co/in/job/artificial-intelligence-engineer-talent-corner-hr-services-47115"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -301,7 +325,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/machine-learning-internship-sclaria-90188">Machine Learning Internship</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>₹23k/mo</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/in/job/machine-learning-internship-sclaria-90188"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -309,7 +333,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ch/job/senior-scientist-lab-data-systems-jobs-dsm-firmenich-com-dsm-com-70463">Senior Scientist - Lab data systems</a></td>
       <td align="center">🇨🇭&nbsp;CH</td>
       <td align="right"><code>—</code></td>
-      <td align="center">4d</td>
+      <td align="center">5d</td>
       <td align="center"><a href="https://karier.co/ch/job/senior-scientist-lab-data-systems-jobs-dsm-firmenich-com-dsm-com-70463"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -317,7 +341,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/data-scientist-central-data-engineering-and-analytics-na-amazon-94563">Data Scientist, Central Data Engineering and Analytics, NA Stores</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/data-scientist-central-data-engineering-and-analytics-na-amazon-94563"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -325,7 +349,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/people-analytics-senior-data-scientist-kraft-heinz-82072">People Analytics Senior Data Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>$120.8k–151k/yr</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/us/job/people-analytics-senior-data-scientist-kraft-heinz-82072"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -333,7 +357,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/fr/job/stagiaire-data-et-ia-agentique-camusat-87086">Stagiaire Data et IA Agentique</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">5d</td>
+      <td align="center">6d</td>
       <td align="center"><a href="https://karier.co/fr/job/stagiaire-data-et-ia-agentique-camusat-87086"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -341,7 +365,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/medical-laboratory-scientist-franklin-county-medical-center-71352">Medical Laboratory Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">6d</td>
+      <td align="center">7d</td>
       <td align="center"><a href="https://karier.co/us/job/medical-laboratory-scientist-franklin-county-medical-center-71352"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -349,7 +373,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/analyst-portfoliomangement-m-w-d-laiqon-1-93615">Analyst – Portfoliomangement (m/w/d)</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">6d</td>
+      <td align="center">7d</td>
       <td align="center"><a href="https://karier.co/de/job/analyst-portfoliomangement-m-w-d-laiqon-1-93615"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -357,7 +381,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/fr/job/research-scientist-bioinformatics-m-f-evotec-france-35094">Research Scientist Bioinformatics (M/F)</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">7d</td>
+      <td align="center">8d</td>
       <td align="center"><a href="https://karier.co/fr/job/research-scientist-bioinformatics-m-f-evotec-france-35094"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -365,7 +389,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/masterstudent-in-w-m-d-satelliten-basierte-datacenters-und-deutsches-zentrum-fur-luft-und-55291">Masterstudent/in (w/m/d) Satelliten-basierte Datacenters und Edge Computing</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">7d</td>
+      <td align="center">8d</td>
       <td align="center"><a href="https://karier.co/de/job/masterstudent-in-w-m-d-satelliten-basierte-datacenters-und-deutsches-zentrum-fur-luft-und-55291"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -373,7 +397,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/ai-engineer-m-w-d-x-customer-ai-telekom-deutschland-32693">AI Engineer (m/w/d/x) Customer AI</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">8d</td>
+      <td align="center">9d</td>
       <td align="center"><a href="https://karier.co/de/job/ai-engineer-m-w-d-x-customer-ai-telekom-deutschland-32693"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -381,7 +405,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/bg/job/machine-learning-engineering-associate-specialist-t1-t2-sapitbusinesssysteme-19845">Machine Learning Engineering Associate/ Specialist (T1/T2)</a></td>
       <td align="center">🇧🇬&nbsp;BG&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">8d</td>
+      <td align="center">9d</td>
       <td align="center"><a href="https://karier.co/bg/job/machine-learning-engineering-associate-specialist-t1-t2-sapitbusinesssysteme-19845"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -389,7 +413,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ch/job/senior-solutions-architect-forward-deployment-ai-m-w-100-myitjob-39461">Senior Solutions Architect Forward Deployment AI (m/w) 100%</a></td>
       <td align="center">🇨🇭&nbsp;CH&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">9d</td>
+      <td align="center">10d</td>
       <td align="center"><a href="https://karier.co/ch/job/senior-solutions-architect-forward-deployment-ai-m-w-100-myitjob-39461"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -397,7 +421,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/senior-data-scientist-cgi-16023">Senior Data Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>$116.2k/yr</code></td>
-      <td align="center">9d</td>
+      <td align="center">10d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-data-scientist-cgi-16023"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -405,7 +429,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/sap-financial-consultant-buxton-consulting-37083">SAP Financial Consultant</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">9d</td>
+      <td align="center">10d</td>
       <td align="center"><a href="https://karier.co/in/job/sap-financial-consultant-buxton-consulting-37083"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -413,7 +437,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/fr/job/stage-ingenieur-e-intelligence-artificielle-ia-generative-sopra-steria-54267">Stage - Ingénieur(e) Intelligence Artificielle - IA Générative, Agents IA, LLM &amp; RAG</a></td>
       <td align="center">🇫🇷&nbsp;FR&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">9d</td>
+      <td align="center">10d</td>
       <td align="center"><a href="https://karier.co/fr/job/stage-ingenieur-e-intelligence-artificielle-ia-generative-sopra-steria-54267"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -421,7 +445,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/jp/job/data-scientist-world-s-largest-anime-manga-fan-community-g-talent-63149">【Data Scientist】World’s Largest Anime &amp; Manga Fan Community / Hybrid / JLPT N2 level</a></td>
       <td align="center">🇯🇵&nbsp;JP&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>¥8.0M/yr</code></td>
-      <td align="center">9d</td>
+      <td align="center">10d</td>
       <td align="center"><a href="https://karier.co/jp/job/data-scientist-world-s-largest-anime-manga-fan-community-g-talent-63149"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -429,7 +453,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/ai-compiler-engineer-senior-senior-staff-rooflineai-28571">AI Compiler Engineer (Senior / Senior Staff)</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">10d</td>
+      <td align="center">11d</td>
       <td align="center"><a href="https://karier.co/de/job/ai-compiler-engineer-senior-senior-staff-rooflineai-28571"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -437,7 +461,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/cn/job/longcat-ji-zuo-agentping-ce-fen-xi-suan-fa-yan-jiu-yuan-meituan-85302">LongCat-基座Agent评测分析算法研究员</a></td>
       <td align="center">🇨🇳&nbsp;CN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">11d</td>
+      <td align="center">12d</td>
       <td align="center"><a href="https://karier.co/cn/job/longcat-ji-zuo-agentping-ce-fen-xi-suan-fa-yan-jiu-yuan-meituan-85302"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -445,7 +469,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/machine-learning-engineer-m-f-d-vla-training-evaluation-agilerobotsse-32775">Machine Learning Engineer (m/f/d) VLA Training &amp; Evaluation</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>—</code></td>
-      <td align="center">11d</td>
+      <td align="center">12d</td>
       <td align="center"><a href="https://karier.co/de/job/machine-learning-engineer-m-f-d-vla-training-evaluation-agilerobotsse-32775"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -453,7 +477,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/development-scientist-oxford-nanopore-technologies-60289">Development Scientist</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">11d</td>
+      <td align="center">12d</td>
       <td align="center"><a href="https://karier.co/gb/job/development-scientist-oxford-nanopore-technologies-60289"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -461,7 +485,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/global/job/python-developer-ai-engineer-document-processing-ayrosa-72552">Python Developer / AI Engineer (Document Processing)</a></td>
       <td align="center">🌍 Global&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">12d</td>
+      <td align="center">13d</td>
       <td align="center"><a href="https://karier.co/global/job/python-developer-ai-engineer-document-processing-ayrosa-72552"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -469,7 +493,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/ai-engineer-zao-begun-56284">AI Engineer</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$200/hr</code></td>
-      <td align="center">12d</td>
+      <td align="center">13d</td>
       <td align="center"><a href="https://karier.co/in/job/ai-engineer-zao-begun-56284"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -477,7 +501,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/software-engineer-ai-automation-docsdocs-technologies-58545">Software Engineer (AI / Automation)</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$20/hr</code></td>
-      <td align="center">13d</td>
+      <td align="center">14d</td>
       <td align="center"><a href="https://karier.co/in/job/software-engineer-ai-automation-docsdocs-technologies-58545"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -485,7 +509,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/staff-mechanical-design-engineer-lettrlabs-91514">Staff Mechanical Design Engineer</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$180k–225k/yr</code></td>
-      <td align="center">13d</td>
+      <td align="center">14d</td>
       <td align="center"><a href="https://karier.co/us/job/staff-mechanical-design-engineer-lettrlabs-91514"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -493,7 +517,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/data-scientist-ptr-global-21000">Data Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$80–90/hr</code></td>
-      <td align="center">13d</td>
+      <td align="center">14d</td>
       <td align="center"><a href="https://karier.co/us/job/data-scientist-ptr-global-21000"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -501,7 +525,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/fi/job/dosentin-arvon-haku-syksy-2026-laaketieteellinen-tiedekunta-university-of-helsinki-80069">Dosentin arvon haku syksy 2026 / Lääketieteellinen tiedekunta</a></td>
       <td align="center">🇫🇮&nbsp;FI</td>
       <td align="right"><code>—</code></td>
-      <td align="center">13d</td>
+      <td align="center">14d</td>
       <td align="center"><a href="https://karier.co/fi/job/dosentin-arvon-haku-syksy-2026-laaketieteellinen-tiedekunta-university-of-helsinki-80069"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -509,7 +533,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/data-scientist-insight-global-29254">Data Scientist</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>₹2.5M–3.5M/yr</code></td>
-      <td align="center">13d</td>
+      <td align="center">14d</td>
       <td align="center"><a href="https://karier.co/in/job/data-scientist-insight-global-29254"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -517,7 +541,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/data-scientist-databricks-and-mosaic-ai-opendata-jobs-33749">Data Scientist, Databricks and Mosaic AI</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$110k–140k/yr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/us/job/data-scientist-databricks-and-mosaic-ai-opendata-jobs-33749"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -525,7 +549,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/spawacz-mag-135-elementy-sprzetu-wojskowego-m-k-ideal-work-germany-61670">Spawacz MAG 135 (elementy sprzętu wojskowego) (m/k)</a></td>
       <td align="center">🇩🇪&nbsp;DE</td>
       <td align="right"><code>€34/hr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/de/job/spawacz-mag-135-elementy-sprzetu-wojskowego-m-k-ideal-work-germany-61670"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -533,7 +557,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/bd/job/astronomer-space-scientist-sme-careers-by-superannotate-73555">Astronomer &amp; Space Scientist</a></td>
       <td align="center">🇧🇩&nbsp;BD&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$100/hr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/bd/job/astronomer-space-scientist-sme-careers-by-superannotate-73555"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -541,7 +565,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/de/job/data-scientist-sme-careers-by-superannotate-36074">Data Scientist</a></td>
       <td align="center">🇩🇪&nbsp;DE&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$100/hr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/de/job/data-scientist-sme-careers-by-superannotate-36074"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -549,7 +573,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/english-quality-assurance-lead-qal-sme-careers-by-superannotate-41252">English Quality Assurance Lead (QAL)</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$35/hr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/us/job/english-quality-assurance-lead-qal-sme-careers-by-superannotate-41252"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -557,7 +581,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/id/job/indonesian-quality-assurance-lead-qal-sme-careers-by-superannotate-73842">Indonesian Quality Assurance Lead (QAL)</a></td>
       <td align="center">🇮🇩&nbsp;ID&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$25/hr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/id/job/indonesian-quality-assurance-lead-qal-sme-careers-by-superannotate-73842"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -565,7 +589,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/hk/job/cantonese-quality-assurance-lead-qal-sme-careers-by-superannotate-34039">Cantonese Quality Assurance Lead (QAL)</a></td>
       <td align="center">🇭🇰&nbsp;HK&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$40/hr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/hk/job/cantonese-quality-assurance-lead-qal-sme-careers-by-superannotate-34039"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -573,7 +597,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/turkish-team-lead-sme-careers-by-superannotate-81225">Turkish Team Lead</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$25/hr</code></td>
-      <td align="center">14d</td>
+      <td align="center">15d</td>
       <td align="center"><a href="https://karier.co/us/job/turkish-team-lead-sme-careers-by-superannotate-81225"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -581,15 +605,23 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/fr/job/seeds-product-development-scientist-f-h-nb-toury-boissay-28-bayer-66893">Seeds Product Development Scientist (F/H/NB) - Toury/Boissay (28)</a></td>
       <td align="center">🇫🇷&nbsp;FR&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>€48k–60k/yr</code></td>
-      <td align="center">15d</td>
+      <td align="center">16d</td>
       <td align="center"><a href="https://karier.co/fr/job/seeds-product-development-scientist-f-h-nb-toury-boissay-28-bayer-66893"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Delft University of Technology (TU Delft)</strong></td>
+      <td><a href="https://karier.co/nl/job/postdoc-modelling-cell-environment-interactions-and-delft-university-of-technology-tu-86702">Postdoc Modelling Cell-Environment Interactions and Educating Responsible AI in Biotechnology</a></td>
+      <td align="center">🇳🇱&nbsp;NL&nbsp;·&nbsp;Hybrid</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">16d</td>
+      <td align="center"><a href="https://karier.co/nl/job/postdoc-modelling-cell-environment-interactions-and-delft-university-of-technology-tu-86702"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
       <td><strong>Decision group</strong></td>
       <td><a href="https://karier.co/br/job/software-developer-engineer-ai-orientation-ai-agent-decision-group-92520">Software Developer Engineer – AI ORIENTATION (AI Agent Software Engineer) Engenheiro(a) de Software Especialista</a></td>
       <td align="center">🇧🇷&nbsp;BR&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">16d</td>
+      <td align="center">17d</td>
       <td align="center"><a href="https://karier.co/br/job/software-developer-engineer-ai-orientation-ai-agent-decision-group-92520"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -597,7 +629,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/my/job/lead-data-scientist-nielsen-iq-85963">Lead, Data Scientist</a></td>
       <td align="center">🇲🇾&nbsp;MY&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">16d</td>
+      <td align="center">17d</td>
       <td align="center"><a href="https://karier.co/my/job/lead-data-scientist-nielsen-iq-85963"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -613,7 +645,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/kz/job/ml-engineer-nlp-llm-oo-lokal-nyi-professional-nyi-77448">ML Engineer (NLP / LLM)</a></td>
       <td align="center">🇰🇿&nbsp;KZ</td>
       <td align="right"><code>KZT 550k/mo</code></td>
-      <td align="center">17d</td>
+      <td align="center">18d</td>
       <td align="center"><a href="https://karier.co/kz/job/ml-engineer-nlp-llm-oo-lokal-nyi-professional-nyi-77448"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -621,7 +653,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/member-of-technical-staff-machine-learning-evaluation-abridge-98139">Member of Technical Staff, Machine Learning Evaluation Platform</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>$221k–260k/yr</code></td>
-      <td align="center">17d</td>
+      <td align="center">18d</td>
       <td align="center"><a href="https://karier.co/us/job/member-of-technical-staff-machine-learning-evaluation-abridge-98139"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -629,7 +661,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ag/job/mathematics-ai-trainer-bilingual-spanish-specialist-rise-data-labs-77431">Mathematics AI Trainer - Bilingual Spanish Specialist</a></td>
       <td align="center">🇦🇬&nbsp;AG&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">17d</td>
+      <td align="center">18d</td>
       <td align="center"><a href="https://karier.co/ag/job/mathematics-ai-trainer-bilingual-spanish-specialist-rise-data-labs-77431"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -637,7 +669,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/us/job/data-scientist-cinch-home-services-25893">Data Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">17d</td>
+      <td align="center">18d</td>
       <td align="center"><a href="https://karier.co/us/job/data-scientist-cinch-home-services-25893"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -645,7 +677,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ru/job/stazher-ds-classic-ml-sber-nachalo-kar-ery-42639">Стажер DS (classic ML)</a></td>
       <td align="center">🇷🇺&nbsp;RU&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">17d</td>
+      <td align="center">18d</td>
       <td align="center"><a href="https://karier.co/ru/job/stazher-ds-classic-ml-sber-nachalo-kar-ery-42639"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -653,7 +685,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ru/job/senior-data-scientist-classic-ml-al-fastrakhovanie-it-72279">Senior Data Scientist (Classic ML)</a></td>
       <td align="center">🇷🇺&nbsp;RU&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">17d</td>
+      <td align="center">18d</td>
       <td align="center"><a href="https://karier.co/ru/job/senior-data-scientist-classic-ml-al-fastrakhovanie-it-72279"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -669,7 +701,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/lead-data-scientist-ai-solutions-ascendion-65805">Lead Data Scientist - AI Solutions</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">18d</td>
+      <td align="center">19d</td>
       <td align="center"><a href="https://karier.co/in/job/lead-data-scientist-ai-solutions-ascendion-65805"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -677,7 +709,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/ai-engineer-agentic-systems-algoleap-technologies-32927">AI Engineer - Agentic Systems</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">18d</td>
+      <td align="center">19d</td>
       <td align="center"><a href="https://karier.co/in/job/ai-engineer-agentic-systems-algoleap-technologies-32927"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -685,7 +717,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/ai-engineer-forward-deployed-dna-growth-12914">AI Engineer - Forward Deployed</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">18d</td>
+      <td align="center">19d</td>
       <td align="center"><a href="https://karier.co/in/job/ai-engineer-forward-deployed-dna-growth-12914"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -693,7 +725,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/au/job/senior-ai-engineer-fourquarters-recruitment-21152">Senior AI Engineer</a></td>
       <td align="center">🇦🇺&nbsp;AU&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>A$180k–190k/yr</code></td>
-      <td align="center">18d</td>
+      <td align="center">19d</td>
       <td align="center"><a href="https://karier.co/au/job/senior-ai-engineer-fourquarters-recruitment-21152"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -701,7 +733,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/nz/job/ai-engineer-techspace-consulting-23632">AI Engineer</a></td>
       <td align="center">🇳🇿&nbsp;NZ</td>
       <td align="right"><code>NZD 130k–155k/yr</code></td>
-      <td align="center">19d</td>
+      <td align="center">20d</td>
       <td align="center"><a href="https://karier.co/nz/job/ai-engineer-techspace-consulting-23632"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -709,7 +741,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/ru/job/rukovoditel-napravleniia-ai-safety-sber-18879">Руководитель направления AI Safety</a></td>
       <td align="center">🇷🇺&nbsp;RU&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">20d</td>
+      <td align="center">21d</td>
       <td align="center"><a href="https://karier.co/ru/job/rukovoditel-napravleniia-ai-safety-sber-18879"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -717,7 +749,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/ai-engineer-e6data-57628">AI Engineer</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">20d</td>
+      <td align="center">21d</td>
       <td align="center"><a href="https://karier.co/in/job/ai-engineer-e6data-57628"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -725,7 +757,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/software-engineer-react-native-ai-quanteon-solutions-88472">Software Engineer -React Native AI</a></td>
       <td align="center">🇮🇳&nbsp;IN</td>
       <td align="right"><code>—</code></td>
-      <td align="center">20d</td>
+      <td align="center">21d</td>
       <td align="center"><a href="https://karier.co/in/job/software-engineer-react-native-ai-quanteon-solutions-88472"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -733,7 +765,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/data-scientist-harnham-48328">Data Scientist</a></td>
       <td align="center">🇬🇧&nbsp;GB&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">20d</td>
+      <td align="center">21d</td>
       <td align="center"><a href="https://karier.co/gb/job/data-scientist-harnham-48328"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -745,27 +777,51 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td align="center"><a href="https://karier.co/gb/job/ai-engineer-hedge-fund-winston-fox-99095"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
+      <td><strong>Hermès</strong></td>
+      <td><a href="https://karier.co/fr/job/cdd-chef-de-projet-data-referentiel-h-f-6-mois-hermes-28630">CDD - Chef de projet Data Référentiel H/F - 6 mois</a></td>
+      <td align="center">🇫🇷&nbsp;FR</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">22d</td>
+      <td align="center"><a href="https://karier.co/fr/job/cdd-chef-de-projet-data-referentiel-h-f-6-mois-hermes-28630"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
       <td><strong>Group One Trading</strong></td>
       <td><a href="https://karier.co/us/job/ai-platform-engineer-group-one-trading-79852">AI Platform Engineer</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>$175k–225k/yr</code></td>
-      <td align="center">21d</td>
+      <td align="center">22d</td>
       <td align="center"><a href="https://karier.co/us/job/ai-platform-engineer-group-one-trading-79852"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>ASUS</strong></td>
+      <td><a href="https://karier.co/ae/job/technical-pr-tpr-pc-hardware-ai-computing-asus-48998">Technical PR (TPR) – PC Hardware &amp; AI Computing</a></td>
+      <td align="center">🇦🇪&nbsp;AE</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">22d</td>
+      <td align="center"><a href="https://karier.co/ae/job/technical-pr-tpr-pc-hardware-ai-computing-asus-48998"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
       <td><strong>Ritchie Bros.</strong></td>
       <td><a href="https://karier.co/us/job/senior-data-scientist-ritchie-bros-84907">Senior Data Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US&nbsp;·&nbsp;Remote</td>
       <td align="right"><code>—</code></td>
-      <td align="center">21d</td>
+      <td align="center">22d</td>
       <td align="center"><a href="https://karier.co/us/job/senior-data-scientist-ritchie-bros-84907"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
+    </tr>
+    <tr>
+      <td><strong>Toloka</strong></td>
+      <td><a href="https://karier.co/rs/job/forward-deployed-ai-engineer-contract-toloka-24865">Forward Deployed AI Engineer (Contract)</a></td>
+      <td align="center">🇷🇸&nbsp;RS&nbsp;·&nbsp;Remote</td>
+      <td align="right"><code>—</code></td>
+      <td align="center">22d</td>
+      <td align="center"><a href="https://karier.co/rs/job/forward-deployed-ai-engineer-contract-toloka-24865"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
       <td><strong>OWT Global</strong></td>
       <td><a href="https://karier.co/us/job/computer-scientist-owt-global-74031">Computer Scientist</a></td>
       <td align="center">🇺🇸&nbsp;US</td>
       <td align="right"><code>—</code></td>
-      <td align="center">21d</td>
+      <td align="center">22d</td>
       <td align="center"><a href="https://karier.co/us/job/computer-scientist-owt-global-74031"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -773,7 +829,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/in/job/information-security-engineer-amadeus-31067">Information Security Engineer</a></td>
       <td align="center">🇮🇳&nbsp;IN&nbsp;·&nbsp;Hybrid</td>
       <td align="right"><code>—</code></td>
-      <td align="center">22d</td>
+      <td align="center">23d</td>
       <td align="center"><a href="https://karier.co/in/job/information-security-engineer-amadeus-31067"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -781,7 +837,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/fr/job/software-engineer-civil-aviation-in-us-energy-jobline-attb-80860">Software Engineer (Civil Aviation) in , us</a></td>
       <td align="center">🇫🇷&nbsp;FR</td>
       <td align="right"><code>—</code></td>
-      <td align="center">22d</td>
+      <td align="center">23d</td>
       <td align="center"><a href="https://karier.co/fr/job/software-engineer-civil-aviation-in-us-energy-jobline-attb-80860"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -789,7 +845,7 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/gb/job/analytical-scientist-medical-device-chemistry-cormica-29163">Analytical Scientist – Medical Device Chemistry</a></td>
       <td align="center">🇬🇧&nbsp;GB</td>
       <td align="right"><code>—</code></td>
-      <td align="center">23d</td>
+      <td align="center">24d</td>
       <td align="center"><a href="https://karier.co/gb/job/analytical-scientist-medical-device-chemistry-cormica-29163"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
     <tr>
@@ -797,64 +853,8 @@ This repository curates **fresh, verified AI & Machine Learning roles** worldwid
       <td><a href="https://karier.co/jp/job/presales-solutions-architect-aipurodakuto-fpt-japan-32416">Presales Solutions Architect 【AIプロダクト】</a></td>
       <td align="center">🇯🇵&nbsp;JP</td>
       <td align="right"><code>¥12.0M/yr</code></td>
-      <td align="center">23d</td>
+      <td align="center">24d</td>
       <td align="center"><a href="https://karier.co/jp/job/presales-solutions-architect-aipurodakuto-fpt-japan-32416"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Computer Futures</strong></td>
-      <td><a href="https://karier.co/jp/job/bilingual-ai-tech-lead-computer-futures-82370">Bilingual AI Tech Lead</a></td>
-      <td align="center">🇯🇵&nbsp;JP&nbsp;·&nbsp;Hybrid</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">23d</td>
-      <td align="center"><a href="https://karier.co/jp/job/bilingual-ai-tech-lead-computer-futures-82370"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>SPOTTED</strong></td>
-      <td><a href="https://karier.co/jp/job/senior-software-engineer-english-hybrid-spotted-90193">Senior Software Engineer - English, Hybrid</a></td>
-      <td align="center">🇯🇵&nbsp;JP&nbsp;·&nbsp;Hybrid</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">23d</td>
-      <td align="center"><a href="https://karier.co/jp/job/senior-software-engineer-english-hybrid-spotted-90193"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Accenture</strong></td>
-      <td><a href="https://karier.co/in/job/ai-native-software-engineer-accenture-59040">AI Native Software Engineer</a></td>
-      <td align="center">🇮🇳&nbsp;IN</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">24d</td>
-      <td align="center"><a href="https://karier.co/in/job/ai-native-software-engineer-accenture-59040"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>johnsonelectric</strong></td>
-      <td><a href="https://karier.co/it/job/motor-control-embedded-software-engineer-model-based-design-johnson-electric-48161">Motor Control &amp; Embedded Software Engineer (Model-Based Design)</a></td>
-      <td align="center">🇮🇹&nbsp;IT</td>
-      <td align="right"><code>€40k–55k/yr</code></td>
-      <td align="center">24d</td>
-      <td align="center"><a href="https://karier.co/it/job/motor-control-embedded-software-engineer-model-based-design-johnson-electric-48161"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Discovr AI</strong></td>
-      <td><a href="https://karier.co/in/job/ai-engineer-se2-agentic-ai-discovr-ai-39561">AI Engineer (SE2) – Agentic AI</a></td>
-      <td align="center">🇮🇳&nbsp;IN</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">24d</td>
-      <td align="center"><a href="https://karier.co/in/job/ai-engineer-se2-agentic-ai-discovr-ai-39561"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Сила знаний (Power of Knowledge)</strong></td>
-      <td><a href="https://karier.co/ru/job/data-analitik-sila-znanii-power-of-knowledge-16216">Дата-аналитик</a></td>
-      <td align="center">🇷🇺&nbsp;RU&nbsp;·&nbsp;Remote</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">24d</td>
-      <td align="center"><a href="https://karier.co/ru/job/data-analitik-sila-znanii-power-of-knowledge-16216"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
-    </tr>
-    <tr>
-      <td><strong>Danish Muslim Aid</strong></td>
-      <td><a href="https://karier.co/dk/job/donorservice-erhvervssponsor-medarbejder-danish-muslim-aid-45342">Donorservice &amp; Erhvervssponsor Medarbejder</a></td>
-      <td align="center">🇩🇰&nbsp;DK</td>
-      <td align="right"><code>—</code></td>
-      <td align="center">24d</td>
-      <td align="center"><a href="https://karier.co/dk/job/donorservice-erhvervssponsor-medarbejder-danish-muslim-aid-45342"><img src="https://img.shields.io/badge/Apply-0066FF?style=flat-square" alt="Apply" /></a></td>
     </tr>
   </tbody>
 </table>
